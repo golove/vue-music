@@ -48,5 +48,8 @@
     "vue-cli-plugin-p11n": "^0.3.0",
     "vue-template-compiler": "^2.6.10"
   },
-  "sideeffects": false
+  "sideeffects": false,
+  "resolutions": {
+    "cross-spawn": "7.1.2"
+  }
 }
